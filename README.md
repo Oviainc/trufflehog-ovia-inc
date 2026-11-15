@@ -1,4 +1,38 @@
 <p align="center">
+  <a href="https://github.com/trufflesecurity/trufflehog">
+        <img src="https://storage.googleapis.com/trufflehog-static-sources/pixel_pig.png" width="200" alt="Ovia Inc — TruffleHog logo">
+  </a>
+</p>
+# TruffleHog — Ovia Inc
+
+> Ovia Inc holds this fork of TruffleHog as part of the OVIA collection, where secret scanning keeps leaked credentials out of the work we ship.
+
+## What this project is
+
+TruffleHog is the most powerful secrets Discovery, Classification, Validation, and Analysis tool. It finds leaked credentials — the secrets machines use to authenticate themselves to other machines — across Git, GitHub, GitLab, Docker, filesystems, S3, GCS, Circle CI, Travis CI, and more. It classifies over 800 secret types, mapping each back to the identity it belongs to, and for every secret it can classify, it can also log in to confirm whether that secret is live or not, with over 700 credential detectors that support active verification against their respective APIs.
+
+## Why this project sits in the OVIA collection
+
+Agents work with real credentials, tokens, and keys every day, and a leaked secret in a repo, a log, or a chat can undo a lot of good work in a hurry. TruffleHog sits in the collection as the security layer — the scanner that finds, verifies, and analyzes leaked credentials across the places our work touches, from Git history to cloud storage. It also fits the observability work, since verified findings tell us which credentials are actually live and need rotating, not just which ones look like secrets.
+
+## Story
+
+TruffleHog was selected from our standing shortlist and approved on November 15, 2026. It is the secret scanner from Truffle Security, rewritten in Go as v3 with over 700 credential detectors, native support for GitHub, GitLab, Docker, filesystems, S3, GCS, Circle CI, and Travis CI, and an enterprise product whose revenue funds the open-source work. We hold this fork so the OVIA collection has a stable secret-scanning capability for the agent work we build and run.
+
+## OVIA modifications
+
+This repository is a fork of [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog).
+
+Our modifications are limited to this README section and repository metadata unless stated otherwise. The code is unchanged from the fork point.
+
+Credit remains with the upstream authors, and the licence is preserved: AGPL-3.0 (GNU Affero General Public License v3.0).
+
+This fork was created on November 15, 2026.
+
+---
+
+
+<p align="center">
   <img alt="GoReleaser Logo" src="https://storage.googleapis.com/trufflehog-static-sources/pixel_pig.png" height="140" />
   <h2 align="center">TruffleHog</h2>
   <p align="center">Find leaked credentials.</p>
