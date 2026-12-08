@@ -9,11 +9,11 @@
 
 ## What this project is
 
-TruffleHog is the most powerful secrets Discovery, Classification, Validation, and Analysis tool. It finds leaked credentials — the secrets machines use to authenticate themselves to other machines — across Git, GitHub, GitLab, Docker, filesystems, S3, GCS, Circle CI, Travis CI, and more. It classifies over 800 secret types, mapping each back to the identity it belongs to, and for every secret it can classify, it can also log in to confirm whether that secret is live or not, with over 700 credential detectors that support active verification against their respective APIs.
+TruffleHog is the most powerful secrets Discovery, Classification, Validation, and Analysis tool. It finds leaked credentials, the secrets machines use to authenticate themselves to other machines, across Git, GitHub, GitLab, Docker, filesystems, S3, GCS, Circle CI, Travis CI, and more. It classifies over 800 secret types, mapping each back to the identity it belongs to, and for every secret it can classify, it can also log in to confirm whether that secret is live or not, with over 700 credential detectors that support active verification against their respective APIs.
 
 ## Why this project sits in the OVIA collection
 
-Agents work with real credentials, tokens, and keys every day, and a leaked secret in a repo, a log, or a chat can undo a lot of good work in a hurry. TruffleHog sits in the collection as the security layer — the scanner that finds, verifies, and analyzes leaked credentials across the places our work touches, from Git history to cloud storage. It also fits the observability work, since verified findings tell us which credentials are actually live and need rotating, not just which ones look like secrets.
+Agents work with real credentials, tokens, and keys every day, and a leaked secret in a repo, a log, or a chat can undo a lot of good work in a hurry. TruffleHog sits in the collection as the security layer, the scanner that finds, verifies, and analyzes leaked credentials across the places our work touches, from Git history to cloud storage. It also fits the observability work, since verified findings tell us which credentials are actually live and need rotating, not just which ones look like secrets.
 
 ## Story
 
