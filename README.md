@@ -29,6 +29,22 @@ Credit remains with the upstream authors, and the licence is preserved: AGPL-3.0
 
 This fork was created on November 15, 2026.
 
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout. TruffleHog est l'outil de découverte, de classification, de validation et d'analyse des secrets divulgués, capable de repérer les identifiants exposés dans Git, les conteneurs, les systèmes de fichiers et le stockage infonuagique, puis de vérifier si ces secrets sont encore actifs. Nous maintenons ce fork pour que la collection OVIA dispose d'une capacité stable d'analyse des secrets pour le travail d'agents que nous construisons et exploitons. Le crédit du projet revient à Truffle Security et la licence AGPL-3.0 est préservée.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo gestionado de principio a fin. TruffleHog es la herramienta de descubrimiento, clasificación, validación y análisis de secretos filtrados, capaz de encontrar credenciales expuestas en Git, contenedores, sistemas de archivos y almacenamiento en la nube, y de verificar si esos secretos siguen activos. Mantenemos este fork para que la colección OVIA tenga una capacidad estable de análisis de secretos para el trabajo con agentes que construimos y operamos. El crédito del proyecto corresponde a Truffle Security y se conserva la licencia AGPL-3.0.
+
+### Modifications and sync
+
+Modifications by Ovia Inc are documentation only: the header at the top of this README, expanded on December 20, 2026 with the studio definition and the French and Spanish editions above. No upstream code was changed in this pass, and no fork code was diverged. Sync status at this pass, verified December 20, 2026 by cross-repository compare: diverged, ahead 2 commits and behind upstream by 69 commits. No sync was applied in this pass; a reviewed sync is the recommendation.
+
 ---
 
 
